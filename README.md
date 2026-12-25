@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm AndyBarker753
 
-<!--
-**AndyBarker753/AndyBarker753** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Ruby
 
-Here are some ideas to get you started:
+I'm a programmer. Enjoy the process.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off-screen
+
+- Loves CTFs
+- Will happily debate editor themes
+
+## Daily drivers
+
+- Python & Django
+- Python & PyTorch
+- JavaScript & Node.js
+- Bash
+- TypeScript & Node.js
+
+## A few things about me
+
+- 🔭 Currently building a bot for personal use
+- 🎯 Interested in developer tooling and self-hosting
+
+_Always happy to talk shop._
